@@ -31,5 +31,15 @@ And tested the server:
 
 ![image](https://github.com/mrmoreirarenata/Renata.Rocket.Chat/assets/96134627/ec88cdba-29cd-4155-8f8c-75df0bf8bba1)
 
+I did a wiki here on github with the step by step (https://github.com/mrmoreirarenata/Renata.Rocket.Chat/wiki/%E2%80%9CRocket.Chat_ES_Renata_Moreira%E2%80%9D)
+
+![image](https://github.com/mrmoreirarenata/Renata.Rocket.Chat/assets/96134627/ea9cefd4-2d54-469f-a462-697047a2a0a0)
+
+
+
+And also create my repo: 
+
+![image](https://github.com/mrmoreirarenata/Renata.Rocket.Chat/assets/96134627/ffe54611-b454-4712-a90f-a4dff03e74c9)
+
  
 
