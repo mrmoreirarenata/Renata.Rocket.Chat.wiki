@@ -20,7 +20,9 @@ I set the the local hosto to port 300 as the instructions from the rocket.chat g
 
 So, now I have the access to the tool: 
 
+![image](https://github.com/mrmoreirarenata/Renata.Rocket.Chat/assets/96134627/4952023a-7fdd-4995-8911-c168ed7b347e)
  
+
 ![image](https://github.com/mrmoreirarenata/Renata.Rocket.Chat/assets/96134627/67bb8077-3b57-4c9a-9db8-193b5d878fa8)
 
 ![image](https://github.com/mrmoreirarenata/Renata.Rocket.Chat/assets/96134627/1b239df0-d66f-4be6-90a4-c7e839e11f0d)
