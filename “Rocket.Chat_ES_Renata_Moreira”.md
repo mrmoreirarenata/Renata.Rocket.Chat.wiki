@@ -64,6 +64,12 @@ And tested the server:
 
 -
 
+Security:
+
+![image](https://github.com/mrmoreirarenata/Renata.Rocket.Chat/assets/96134627/ba085192-78b2-4440-bc84-41c07b2d5f75)
+
+-
+-
 
 
 
