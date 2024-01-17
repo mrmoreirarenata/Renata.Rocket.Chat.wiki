@@ -39,7 +39,7 @@ I did a wiki here on github with the step by step (https://github.com/mrmoreirar
 
 
 
-And also create my repo: 
+And also create my repo, you can access here https://github.com/mrmoreirarenata/-Rocket.Chat_ES_Renata_Moreira- :
 
 ![image](https://github.com/mrmoreirarenata/Renata.Rocket.Chat/assets/96134627/ffe54611-b454-4712-a90f-a4dff03e74c9)
 
